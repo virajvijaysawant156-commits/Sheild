@@ -1,0 +1,10 @@
+{
+  "name": "S.H.I.E.L.D. — Women Safety Emergency Response",
+  "description": "Smart Help, Immediate Emergency Location & Defence: Women safety SOS, GPS location sharing, responder coordination, emergency tracking, and resource reallocation system.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
